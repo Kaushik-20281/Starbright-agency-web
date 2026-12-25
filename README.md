@@ -1,23 +1,41 @@
-# Star Bright Agency — Business Web Application
+# 🌾 Star Bright Agency — Agricultural Machinery Showcase
 
-**Live Site:** [https://celebrated-kitsune-dae267.netlify.app/](https://celebrated-kitsune-dae267.netlify.app/)
+> *Empowering Indian Agriculture — Equipping farmers in Coimbatore and across Tamil Nadu with high-durability, fuel-efficient power tillers, weeders, and crop processing tools.*
 
-## Overview
-A responsive commercial web application designed and developed for **Star Bright Agency** to establish an online presence, showcase business services, and streamline prospective client inquiries.
+🔗 **Live Demo:** [celebrated-kitsune-dae267.netlify.app](https://celebrated-kitsune-dae267.netlify.app/)
 
-## Key Features
-- **Responsive Design:** Optimized layout that adapts seamlessly across mobile, tablet, and desktop screens.
-- **Service Showcase:** Clear, structured presentation of Star Bright Agency's core offerings and company profile.
-- **Streamlined Client Inquiries:** Intuitive navigation and direct contact flow to convert visitors into business leads.
-- **Production Hosting:** Deployed on Netlify for fast, reliable static asset delivery.
+---
 
-## Tech Stack
-- **Design & Development:** Antigravity
-- **Web Technologies:** HTML5, CSS3, JavaScript
-- **Hosting & Deployment:** Netlify
+## 📸 Screenshots
 
-## Running Locally
-1. Open the project folder in **Visual Studio Code**.
-2. Launch `index.html` directly in your browser, or start a local preview server:
+### Hero & Quick Actions
+![Star Bright Agency Hero](./assets/hero.jpg)
+
+### Product Catalog
+![Star Bright Agency Products](./assets/products.jpg)
+
+---
+
+## ✨ Key Features
+
+- **Interactive Product Catalog:** Showcases farming machinery—including Power Weeders, Power Tillers, and Chaff Cutters—with engine specs, capacity details, and category badges (`Top Seller`, `Heavy Duty`, `Fodder Tool`, `Pest Control`).
+- **Instant Dealer Contact:** Direct **Call Now / Call Dealer** buttons and a floating **WhatsApp** quick-inquiry action for farmers.
+- **Quote & Inquiry Tracking:** Built-in **Request Quote**, **Inquire**, and **Inquiry Logs** counter to track customer requests.
+- **Responsive UI & Theme Toggle:** Clean navigation (`Home`, `About`, `Products`, `Reviews`, `FAQ`, `Contact`) with light/dark mode support.
+
+---
+
+## 🚀 Deployment
+
+Hosted live on **Netlify**: [https://celebrated-kitsune-dae267.netlify.app/](https://celebrated-kitsune-dae267.netlify.app/)
+
+---
+
+## 📁 Local Setup
+
+1. Clone the repository:
    ```bash
-   python -m http.server 8000
+   git clone https://github.com/Kaushik-20281/<your-repo-name>.git
+   cd <your-repo-name>
+   ```
+2. Open `index.html` in your browser (or run `npm install && npm run dev` if using a bundler like Vite).
