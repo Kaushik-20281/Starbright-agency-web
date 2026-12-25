@@ -9,10 +9,10 @@
 ## 📸 Screenshots
 
 ### Hero & Quick Actions
-![Star Bright Agency Hero](./assets/hero.jpg)
+![Star Bright Agency Hero](./assets/hero.png)
 
 ### Product Catalog
-![Star Bright Agency Products](./assets/products.jpg)
+![Star Bright Agency Products](./assets/product.png)
 
 ---
 
@@ -35,7 +35,7 @@ Hosted live on **Netlify**: [https://celebrated-kitsune-dae267.netlify.app/](htt
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/Kaushik-20281/<your-repo-name>.git
-   cd <your-repo-name>
+   git clone [https://github.com/Kaushik-20281/Starbright-agency.git](https://github.com/Kaushik-20281/Starbright-agency.git)
+   cd Starbright-agency
    ```
 2. Open `index.html` in your browser (or run `npm install && npm run dev` if using a bundler like Vite).
